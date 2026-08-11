@@ -1,0 +1,2 @@
+# Allow replication connections from localhost by the replicator role
+host    replication     replicator      127.0.0.1/32            md5

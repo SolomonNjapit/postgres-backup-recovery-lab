@@ -1,0 +1,4 @@
+# WAL Archiving Configuration
+wal_level = replica
+archive_mode = on
+archive_command = 'cp %p /home/solomon/backups/wal/%f'
